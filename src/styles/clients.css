@@ -1,0 +1,55 @@
+/* Clientes: carteira, verba, mensalidade e filtros */
+.clients-page .page-sub { margin-top: -10px; color: var(--text-2); font-size: 13.5px; }
+.clients-count { color: var(--text-3); font-size: 12px; }
+.clients-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap); }
+.clients-toolbar { display: flex; align-items: center; gap: 10px; padding: 12px; flex-wrap: wrap; }
+.clients-toolbar .search-box { flex: 1 1 280px; }
+.clients-toolbar select { flex: 0 0 185px; width: 185px; min-width: 0; }
+.clients-loading { padding: 40px; text-align: center; color: var(--text-3); }
+
+.clients-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: var(--gap); }
+.client-card { position: relative; display: flex; flex-direction: column; gap: 12px; padding: 18px; overflow: hidden; }
+.client-card::before { content: ''; position: absolute; inset: 0 auto 0 0; width: 3px; background: var(--client-color); }
+.client-card-head { display: flex; align-items: flex-start; gap: 11px; }
+.client-logo {
+  width: 44px; height: 44px; flex: none; display: grid; place-items: center;
+  background: color-mix(in srgb, var(--client-color) 14%, transparent);
+  border: 1px solid color-mix(in srgb, var(--client-color) 36%, transparent);
+  font-family: var(--font-display); font-size: 14px; font-weight: 800;
+}
+.client-card-title { flex: 1 1 auto; min-width: 0; }
+.client-card-title h3 { font-size: 15px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.client-card-title > span { display: block; margin-top: 2px; color: var(--text-3); font-size: 11px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.client-card-title em { font-style: normal; }
+
+.client-card-money { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; padding: 11px 12px; background: var(--surface-2); border: 1px solid var(--border); }
+.client-card-money > div { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.client-card-money span { color: var(--text-3); font-size: 10px; text-transform: uppercase; letter-spacing: 0.06em; }
+.client-card-money strong { font-size: 15px; font-variant-numeric: tabular-nums; color: var(--accent-text); overflow: hidden; text-overflow: ellipsis; }
+.client-card-money > div + div strong { color: var(--text); }
+.client-card-contact { display: flex; flex-direction: column; gap: 4px; }
+.client-card-contact span { display: inline-flex; align-items: center; gap: 6px; color: var(--text-2); font-size: 11px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.client-card-contact svg { color: var(--text-3); }
+.client-card-contract { display: flex; align-items: center; gap: 6px; color: var(--text-3); font-size: 10.5px; }
+.client-card-contract svg { color: var(--accent-text); }
+.client-card-contract em { font-style: normal; color: var(--text-3); }
+.client-card-list { display: flex; flex-direction: column; gap: 5px; }
+.client-card-list-label { display: inline-flex; align-items: center; gap: 5px; color: var(--text-3); font-size: 10px; text-transform: uppercase; letter-spacing: 0.06em; }
+.client-chips { display: flex; flex-wrap: wrap; gap: 5px; }
+.client-chip { padding: 3px 7px; background: var(--accent-soft); border: 1px solid var(--accent-border); color: var(--accent-text); font-size: 10px; }
+.client-chip.is-tool { background: var(--surface-3); border-color: var(--border-strong); color: var(--text-2); }
+.client-chip.is-tag { background: none; border-color: transparent; color: var(--text-3); padding-left: 0; }
+.client-card-notes { margin: 0; padding: 9px 10px; background: var(--surface-2); color: var(--text-2); font-size: 11.5px; line-height: 1.55; white-space: pre-wrap; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.client-card-foot { display: flex; gap: 6px; margin-top: auto; padding-top: 10px; border-top: 1px solid var(--border); }
+.client-card-foot .btn { flex: 1 1 auto; }
+
+.client-color-row { display: flex; flex-direction: column; gap: 9px; }
+.client-colors { display: flex; flex-wrap: wrap; gap: 7px; }
+
+@media (max-width: 900px) {
+  .clients-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 620px) {
+  .clients-stats { grid-template-columns: minmax(0, 1fr); }
+  .clients-toolbar > select { flex: 1 1 45%; }
+}

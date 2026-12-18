@@ -1,0 +1,53 @@
+/* Usuarios: aprovacao, permissoes e gestao administrativa */
+.users-page .page-sub { margin-top: -10px; color: var(--text-2); font-size: 13.5px; }
+.users-pending { border-color: var(--accent-border); background: linear-gradient(120deg, var(--accent-soft), transparent 60%), var(--surface); }
+.users-pending .panel-head h3 { display: flex; align-items: center; gap: 7px; }
+.users-pending .panel-head h3 svg { color: var(--accent-text); }
+.users-pending-list { display: flex; flex-direction: column; }
+.users-pending-item { display: flex; align-items: center; gap: 11px; padding: 11px 0; border-top: 1px solid var(--border); }
+.users-pending-copy { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.users-pending-copy strong { font-size: 12.5px; }
+.users-pending-copy span { display: inline-flex; align-items: center; gap: 5px; color: var(--text-3); font-size: 11px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.users-pending-copy small { color: var(--text-3); font-size: 10px; }
+
+.users-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 6px 12px; }
+.users-toolbar .tabs { margin-bottom: 0; border-bottom: 0; flex: 1 1 auto; }
+.users-toolbar .tab-btn { padding: 8px 11px; font-size: 12px; }
+.users-toolbar .search-box { width: 240px; flex: none; }
+.users-toolbar .tab-btn b { margin-left: 4px; padding: 0 5px; background: var(--warning); color: #1a1205; font-size: 10px; }
+.users-loading { padding: 40px; text-align: center; color: var(--text-3); }
+
+.users-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: var(--gap); }
+.user-card { display: flex; flex-direction: column; gap: 10px; padding: 17px; }
+.user-card.is-pending { border-color: color-mix(in srgb, var(--warning) 32%, transparent); }
+.user-card-head { display: flex; align-items: center; gap: 10px; }
+.user-card-copy { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; }
+.user-card-copy strong { font-size: 13.5px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.user-card-copy strong em { font-style: normal; font-weight: 500; color: var(--text-3); }
+.user-card-copy span { color: var(--text-3); font-size: 11px; }
+.user-card-badges { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; flex: none; }
+.user-card-badges .pill { display: inline-flex; align-items: center; gap: 4px; }
+.user-card-info { display: flex; flex-direction: column; gap: 4px; }
+.user-card-info span { display: inline-flex; align-items: center; gap: 6px; color: var(--text-2); font-size: 11px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.user-card-info svg { color: var(--text-3); }
+.user-card-bio { margin: 0; color: var(--text-3); font-size: 11.5px; line-height: 1.55; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.user-card-date { color: var(--text-3); font-size: 10px; }
+.user-card-actions { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; margin-top: auto; padding-top: 10px; border-top: 1px solid var(--border); }
+.user-card-actions .btn { flex: 1 1 auto; }
+.user-card-shield { display: grid; place-items: center; color: var(--accent-text); }
+
+.users-editor-head { display: flex; align-items: center; gap: 12px; padding: 11px; background: var(--surface-2); border: 1px solid var(--border); }
+.users-editor-head > div { display: flex; flex-direction: column; min-width: 0; }
+.users-editor-head strong { font-size: 14px; }
+.users-editor-head span { color: var(--text-3); font-size: 11.5px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.users-switches { display: flex; flex-direction: column; gap: 10px; padding: 13px; background: var(--surface-2); border: 1px solid var(--border); }
+.users-switch-row { display: flex; align-items: center; gap: 11px; }
+.users-switch-row > div { display: flex; flex-direction: column; gap: 2px; }
+.users-switch-row strong { font-size: 12.5px; }
+.users-switch-row small { font-size: 11px; color: var(--text-3); line-height: 1.45; }
+
+@media (max-width: 760px) {
+  .users-toolbar { flex-direction: column; align-items: stretch; }
+  .users-toolbar .search-box { width: 100%; }
+  .users-pending-item { flex-wrap: wrap; }
+}
